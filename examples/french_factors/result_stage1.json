@@ -1,0 +1,87 @@
+{
+  "canaries": {
+    "HML": {
+      "c2_limit": 0.02239185467910589,
+      "c2_pass": true,
+      "c2_size_reject_rate": 0.017,
+      "c3_effect_pct_per_month": 1.8203017453693635,
+      "c3_limit": 0.99,
+      "c3_pass": true,
+      "c3_planted_power": 1.0
+    },
+    "RMW": {
+      "c2_limit": 0.02239185467910589,
+      "c2_pass": false,
+      "c2_size_reject_rate": 0.0255,
+      "c3_effect_pct_per_month": 1.187469700911503,
+      "c3_limit": 0.99,
+      "c3_pass": false,
+      "c3_planted_power": 0.989
+    },
+    "UMD": {
+      "c2_limit": 0.02239185467910589,
+      "c2_pass": false,
+      "c2_size_reject_rate": 0.044,
+      "c3_effect_pct_per_month": 2.381036123831405,
+      "c3_limit": 0.99,
+      "c3_pass": false,
+      "c3_planted_power": 0.955
+    }
+  },
+  "canary_c1_loader_poison": {
+    "calibration_returns_exactly_the_calibration_rows": true,
+    "nothing_after_200412_converted": true,
+    "test_mode_without_gate_raises": true
+  },
+  "cpu_count": 14,
+  "data": [
+    {
+      "downloaded_utc": "2026-11-22T08:12:28Z",
+      "http_status": 200,
+      "members": [
+        {
+          "name": "F-F_Research_Data_Factors.csv",
+          "sha256": "a3894d74d553cab812eabbe706bdbf443c97eb20b24b05e3e5f3ce47e46b90bb"
+        }
+      ],
+      "zip_file": "F-F_Research_Data_Factors_CSV.zip",
+      "zip_sha256": "b03d39e4bb253dda0f14893db3b78e64b40b8d6549a0fc0fd4111dae84c98618"
+    },
+    {
+      "downloaded_utc": "2026-11-22T08:12:29Z",
+      "http_status": 200,
+      "members": [
+        {
+          "name": "F-F_Research_Data_5_Factors_2x3.csv",
+          "sha256": "0028f2f3b9f634c34a2bdc0e67dc1e6fc22a2ef18b77177a7926635a785330dd"
+        }
+      ],
+      "zip_file": "F-F_Research_Data_5_Factors_2x3_CSV.zip",
+      "zip_sha256": "17d7a575e71d6764a70ddec3f8d887756c0eebf3a60f64d6ba95d2adde3fed26"
+    },
+    {
+      "downloaded_utc": "2026-11-22T08:12:29Z",
+      "http_status": 200,
+      "members": [
+        {
+          "name": "F-F_Momentum_Factor.csv",
+          "sha256": "81ff7cab5517159daa5a66c83fd90d4076a0864be2d5fef179719c0f9049a8cb"
+        }
+      ],
+      "zip_file": "F-F_Momentum_Factor_CSV.zip",
+      "zip_sha256": "27ed60e5b2caa9ea334a261cddfa864a9926f6bf45e9677c95dfd835c5abb315"
+    }
+  ],
+  "erratum_file": "ERRATUM_2026-11-22_C2_UMD.md",
+  "erratum_sha256": "66cd0cdbb08b349926722de3f65f7d2b66f3219672fce09960888824b620dd96",
+  "factors": {},
+  "fee_book_sha256": "d711f789bc0994f6a9909dec5253b4f6b0cd254ccb8e1db696e453481a3dd181",
+  "max_yyyymm_parsed": 200412,
+  "note_1_seal_sha256": "0a75cc1d5c6322a431f2621aea5bafdb8a9589b277b0888f610ac848d9a92ce5",
+  "outcome": "INVALID (method reason): a canary failed under note 1; the example closes",
+  "plan_seal_sha256": "660f869c3a28a0792adceacf49e318af9043ab88aecf90a6366f5cf10564dcec",
+  "power_gate_sha256": null,
+  "runtime_seconds": 76.66644024848938,
+  "toolkit_version": "0.1.0",
+  "workers": 14
+}

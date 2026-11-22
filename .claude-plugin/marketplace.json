@@ -1,0 +1,14 @@
+{
+  "name": "prereg-research-agents-marketplace",
+  "owner": {
+    "name": "Dennis Gallicchio"
+  },
+  "description": "Marketplace for the prereg-research-agents plugin.",
+  "plugins": [
+    {
+      "name": "prereg-research-agents",
+      "source": "./",
+      "description": "Pre-registered research workflow: three roles, sealed plans, causal-entry audit, cumulative Holm, single-source costs."
+    }
+  ]
+}

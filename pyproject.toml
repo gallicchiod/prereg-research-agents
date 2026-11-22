@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prereg-research-agents"
+version = "1.0.0"
+description = "Pre-registered quantitative research with separated AI agents: validation toolkit (import name prereg_validation) and Claude Code plugin."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Dennis Gallicchio" }]
+dependencies = ["numpy>=1.24", "pandas>=2.0"]
+
+[project.optional-dependencies]
+test = ["pytest>=7.4"]
+
+[project.scripts]
+prereg-validation = "prereg_validation.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["prereg_validation*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

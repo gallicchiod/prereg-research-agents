@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this toolkit or its method, please cite it as below."
+type: software
+title: "prereg-research-agents: pre-registered quantitative research with separated AI agents"
+authors:
+  - given-names: Dennis
+    family-names: Gallicchio
+version: "1.0"
+date-released: "2026-11-22"
+license: Apache-2.0
+# repository-code: da aggiungere quando l'indirizzo GitHub è noto
+keywords:
+  - preregistration
+  - multiple testing
+  - Holm correction
+  - backtesting
+  - research methods
+  - AI agents
+references:
+  - type: report
+    title: "Is there a net edge for a retail trader in micro futures? A pre-registered study, 2025-2026"
+    authors:
+      - given-names: Dennis
+        family-names: Gallicchio
+    year: 2026

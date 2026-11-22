@@ -1,0 +1,23 @@
+{
+  "schema": "fund_fee_book_v1",
+  "note": "Annual fund expense ratios read on the issuer pages on the consultation date. Single source of every fee used by the french_factors example. Not investment advice.",
+  "funds": {
+    "VLUE": {"name": "iShares MSCI USA Value Factor ETF", "issuer": "iShares (BlackRock)", "benchmark": "MSCI USA Enhanced Value Index",
+             "annual_fee_pct": 0.15,
+             "source": {"url": "https://www.ishares.com/us/products/251616/ishares-msci-usa-value-factor-etf", "consulted": "2026-11-22", "label": "Expense Ratio (fees as stated in the prospectus)"}},
+    "QUAL": {"name": "iShares MSCI USA Quality Factor ETF", "issuer": "iShares (BlackRock)", "benchmark": "MSCI USA Sector Neutral Quality Index",
+             "annual_fee_pct": 0.15,
+             "source": {"url": "https://www.ishares.com/us/products/256101/ishares-msci-usa-quality-factor-etf", "consulted": "2026-11-22", "label": "Expense Ratio (fees as stated in the prospectus)"}},
+    "MTUM": {"name": "iShares MSCI USA Momentum Factor ETF", "issuer": "iShares (BlackRock)", "benchmark": "MSCI USA Momentum SR Variant Index",
+             "annual_fee_pct": 0.15,
+             "source": {"url": "https://www.ishares.com/us/products/251614/ishares-msci-usa-momentum-factor-etf", "consulted": "2026-11-22", "label": "Expense Ratio (fees as stated in the prospectus)"}},
+    "ITOT": {"name": "iShares Core S&P Total U.S. Stock Market ETF", "issuer": "iShares (BlackRock)", "benchmark": "S&P Total Market Index (TMI)",
+             "annual_fee_pct": 0.03,
+             "source": {"url": "https://www.ishares.com/us/products/239724/ishares-core-sp-total-us-stock-market-etf", "consulted": "2026-11-22", "label": "Expense Ratio (fees as stated in the prospectus)"}}
+  },
+  "pairs": {
+    "HML": {"factor_fund": "VLUE", "broad_fund": "ITOT"},
+    "RMW": {"factor_fund": "QUAL", "broad_fund": "ITOT"},
+    "UMD": {"factor_fund": "MTUM", "broad_fund": "ITOT"}
+  }
+}

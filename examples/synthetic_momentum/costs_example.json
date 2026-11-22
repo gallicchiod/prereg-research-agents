@@ -1,0 +1,23 @@
+{
+  "schema": "cost_book_v1",
+  "note": "SYNTHETIC cost book for a fictitious instrument. Every number below is invented for the example; none comes from a real exchange or broker. Replace it with a sourced book (real URLs and consultation dates) for real work.",
+  "instruments": {
+    "EXAMPLE": {
+      "kind": "future",
+      "synthetic": true,
+      "multiplier": 10.0,
+      "tick": 0.25,
+      "commission_per_side": 0.85,
+      "exchange_fee_per_side": 0.60,
+      "spread_ticks_floor": 1,
+      "reference_price": 4000.0,
+      "price_band": [2000.0, 8000.0],
+      "expected_bps_per_side": [0.2, 0.8],
+      "sources": {
+        "commission": {"url": "https://example.invalid/synthetic/commission", "consulted": "2026-01-01"},
+        "exchange_fee": {"url": "https://example.invalid/synthetic/exchange-fee", "consulted": "2026-01-01"},
+        "multiplier": {"url": "https://example.invalid/synthetic/contract-spec", "consulted": "2026-01-01"}
+      }
+    }
+  }
+}

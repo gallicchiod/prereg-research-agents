@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+build/
+dist/
+examples/synthetic_momentum/out/
+examples/french_factors/data/
+examples/french_factors/out/
