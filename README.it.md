@@ -28,11 +28,23 @@ chiuso INVALID dai propri canarini prima che si aprisse la finestra di prova. Lo
 alcuni dei modi in cui chi fa ricerca, persona o agente, può ingannarsi.
 
 > **Repository collegati**
-> [`retail-futures-edge-study`](https://github.com/[DA COMPLETARE]/retail-futures-edge-study): lo studio da cui nasce
+> [`retail-futures-edge-study`](https://github.com/gallicchiod/retail-futures-edge-study): lo studio da cui nasce
 > questo strumento: rapporto, registro delle prove, errata, codice delle due fasi (catena LSTM e pipeline a stadi
 > con piani sigillati), nessun dato.
 
 Versione inglese (di riferimento): [`README.md`](README.md).
+
+## Avvio rapido
+
+```bash
+git clone https://github.com/gallicchiod/prereg-research-agents && cd prereg-research-agents
+python -m venv .venv && .venv/bin/pip install -e ".[test]"
+.venv/bin/python -m pytest -q                                      # 104 test, senza rete
+.venv/bin/python examples/synthetic_momentum/run_example.py       # tutto il metodo su dati sintetici, pochi secondi
+claude --plugin-dir .                                              # carica skill e agenti in Claude Code
+```
+
+L'esempio finisce con due verdetti, uno per mondo sintetico: `no_effect: FALSIFIED` e `planted_effect: CONFIRMED`.
 
 ## A che cosa serve
 
@@ -171,11 +183,6 @@ all'esposizione statica, e un null che permuta le posizioni (non i rendimenti) c
 
 ## Limiti: che cosa NON fa
 
-- **I verdetti sono più severi che nello studio.** `verdict` dà INVALID sotto il cancello di potenza. Nello studio le
-  prove eseguite sotto il 60 % per ordine scritto dell'autore sono state giudicate INCONCLUSIVE (il sistema su MNQ
-  all'8 %); lo strumento non riproduce quell'eccezione. Il suo registro ha colonne proprie: quello dello studio va
-  convertito prima dell'uso.
-
 - **Non trova strategie.** Controlla una misura; non suggerisce che cosa misurare.
 - **Non è un motore di backtest**: la pipeline è la vostra; lo strumento la controlla dall'esterno.
 - **Non è una fonte di dati**: non contiene dati di mercato. Il primo esempio è interamente sintetico; il secondo
@@ -190,6 +197,10 @@ all'esposizione statica, e un null che permuta le posizioni (non i rendimenti) c
   soglie dei canarini 4 e 3). Sono valori predefiniti su cui si può non essere d'accordo, ma il disaccordo va scritto in
   un piano sigillato, non deciso dopo aver visto i numeri.
 - La scansione dei costi è un insieme di espressioni regolari: blocca una classe di errori, non ne dimostra l'assenza.
+- **I verdetti sono più severi che nello studio.** `verdict` dà INVALID sotto il cancello di potenza. Nello studio le
+  prove eseguite sotto il 60 % per ordine scritto dell'autore sono state giudicate INCONCLUSIVE (il sistema su MNQ
+  all'8 %); lo strumento non riproduce quell'eccezione. Il suo registro ha colonne proprie: quello dello studio va
+  convertito prima dell'uso.
 
 ## Citazione
 

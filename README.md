@@ -25,11 +25,23 @@ data was closed INVALID by its own canaries before the test window was opened. T
 blocks some of the ways a researcher, human or agent, can fool themselves.
 
 > **Related repository**
-> [`retail-futures-edge-study`](https://github.com/[DA COMPLETARE]/retail-futures-edge-study): the study this toolkit
+> [`retail-futures-edge-study`](https://github.com/gallicchiod/retail-futures-edge-study): the study this toolkit
 > comes from: report, ledger of the trials, errata, code of the two phases (LSTM chain and staged pre-registered
 > pipeline), no data.
 
 Italian version: [`README.it.md`](README.it.md).
+
+## Quick start
+
+```bash
+git clone https://github.com/gallicchiod/prereg-research-agents && cd prereg-research-agents
+python -m venv .venv && .venv/bin/pip install -e ".[test]"
+.venv/bin/python -m pytest -q                                      # 104 tests, no network
+.venv/bin/python examples/synthetic_momentum/run_example.py       # whole method on synthetic data, a few seconds
+claude --plugin-dir .                                              # load the skills and agents in Claude Code
+```
+
+The example ends with two verdicts, one per synthetic world: `no_effect: FALSIFIED` and `planted_effect: CONFIRMED`.
 
 ## What it is for
 
@@ -164,10 +176,6 @@ returns) preserves exposure. `tests/test_nulls.py::test_net_long_strategy_pitfal
 
 ## Limits: what it does NOT do
 
-- **Verdicts are stricter than in the study.** `verdict` returns INVALID below the power gate. In the study, trials run
-  below 60 % power by the author's written order were judged INCONCLUSIVE (the MNQ system at 8 %); the toolkit does not
-  reproduce that exception. Its ledger has its own columns: the study's ledger must be converted before use.
-
 - It does **not find strategies**. It checks a measurement; it does not suggest what to measure.
 - It is **not a backtester**: you bring your own pipeline; the toolkit checks it from the outside.
 - It is **not a data source**: no market data ships with it. The first example is fully synthetic; the second
@@ -183,6 +191,9 @@ returns) preserves exposure. `tests/test_nulls.py::test_net_long_strategy_pitfal
   60 %, canary thresholds 4 and 3). They are defaults you can disagree with, but disagreeing should be written in a
   sealed plan, not decided after seeing the numbers.
 - The cost scanner is a set of regular expressions: it blocks a class of mistakes, it does not prove their absence.
+- **Verdicts are stricter than in the study.** `verdict` returns INVALID below the power gate. In the study, trials run
+  below 60 % power by the author's written order were judged INCONCLUSIVE (the MNQ system at 8 %); the toolkit does not
+  reproduce that exception. Its ledger has its own columns: the study's ledger must be converted before use.
 
 ## Citation
 

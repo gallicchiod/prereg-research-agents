@@ -8,7 +8,7 @@ authors:
 version: "1.0"
 date-released: "2026-11-22"
 license: Apache-2.0
-# repository-code: da aggiungere quando l'indirizzo GitHub è noto
+repository-code: "https://github.com/gallicchiod/prereg-research-agents"
 keywords:
   - preregistration
   - multiple testing
