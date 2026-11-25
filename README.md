@@ -29,7 +29,7 @@ blocks some of the ways a researcher, human or agent, can fool themselves.
 > comes from: report, ledger of the trials, errata, code of the two phases (LSTM chain and staged pre-registered
 > pipeline), no data.
 
-Italian version: [`README.it.md`](README.it.md).
+Italian version: [`README.it.md`](README.it.md) (this English version is the reference).
 
 ## Quick start
 
@@ -55,7 +55,7 @@ from the outside; the plugin gives AI agents the roles and checklists to follow 
 The method was built, error after error, during the study linked above (micro futures on Nasdaq 100, S&P 500 and
 gold at retail costs, closed in November 2026 without a net edge found). The study's own code stays with the study;
 this repository is a generic rewrite of the validation layer and of the agent definitions, with every project path,
-instrument and cost removed. The study's report (sections 6 and 7) explains why each rule exists; this repository
+instrument and cost removed. The study's [report](https://github.com/gallicchiod/retail-futures-edge-study/blob/main/report/RESEARCH_REPORT.md) (sections 6 and 7) explains why each rule exists; this repository
 only carries the rules.
 
 ## What it contains
@@ -152,7 +152,7 @@ What happens, in this order (see `examples/synthetic_momentum/README.md` for the
 French Data Library, net of factor-ETF fees, with a calibration window physically separated from the test window and
 a power gate that stops the run before the test window is loaded if the declared effect cannot be detected. The data
 is **downloaded at run time** (network needed the first time) and never bundled: `data/` and `out/` are git-ignored.
-In the recorded run a size canary stopped the sealed test, a sealed amendment replaced it, and the size and planted
+In the recorded run a size canary (the test's false-rejection rate) stopped the sealed test, a sealed amendment replaced it, and the size and planted
 canaries failed again for two of the three factors, so the example closed as **INVALID**: an example of the stop
 rules working, not of a finding. It is a replication, not a discovery, and not investment advice. See
 `examples/french_factors/README.md`; its offline tests use a synthetic file layout.

@@ -23,3 +23,4 @@ references:
       - given-names: Dennis
         family-names: Gallicchio
     year: 2026
+    repository-code: "https://github.com/gallicchiod/retail-futures-edge-study"

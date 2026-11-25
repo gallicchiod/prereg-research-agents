@@ -58,7 +58,7 @@ ricerca dall'esterno; il plugin dà agli agenti i ruoli e gli elenchi di control
 Il metodo è stato costruito, errore dopo errore, durante lo studio indicato sopra (future micro su Nasdaq 100, S&P 500
 e oro ai costi di un privato, chiuso nel novembre 2026 senza trovare un vantaggio netto). Il codice dello studio resta
 con lo studio; questo repository è una riscrittura generica dello strato di validazione e delle definizioni degli
-agenti, senza percorsi, strumenti o costi del progetto. Il rapporto dello studio (sezioni 6 e 7) spiega perché esiste
+agenti, senza percorsi, strumenti o costi del progetto. Il [rapporto dello studio](https://github.com/gallicchiod/retail-futures-edge-study/blob/main/report/RAPPORTO_DI_RICERCA.md) (sezioni 6 e 7) spiega perché esiste
 ogni regola; questo repository porta solo le regole.
 
 ## Che cosa contiene
@@ -157,9 +157,9 @@ Che cosa succede, in quest'ordine (dettagli in `examples/synthetic_momentum/READ
 French Data Library, al netto delle commissioni degli ETF fattoriali, con una finestra di taratura separata fisicamente
 dalla finestra di prova e un cancello di potenza che ferma la corsa prima di caricare la finestra di prova se l'effetto
 dichiarato non si può rilevare. I dati si **scaricano al momento della corsa** (la prima volta serve la rete) e non sono
-mai inclusi: `data/` e `out/` sono ignorati da git. Nella corsa registrata un canarino sul livello del test ha fermato il test
-sigillato, un emendamento sigillato l'ha sostituito, e i canarini di ampiezza e dell'effetto piantato sono falliti di
-nuovo per due fattori su tre: l'esempio si è chiuso **INVALID**. È un esempio delle regole di arresto che funzionano,
+mai inclusi: `data/` e `out/` sono ignorati da git. Nella corsa registrata un canarino del livello del test (il tasso di falsi rifiuti) ha
+fermato il test sigillato, un emendamento sigillato l'ha sostituito, e i canarini del livello e dell'effetto piantato
+sono falliti di nuovo per due fattori su tre: l'esempio si è chiuso **INVALID**. È un esempio delle regole di arresto che funzionano,
 non di un risultato; è una replica, non una scoperta, e non è un consiglio d'investimento. Vedi
 `examples/french_factors/README.md` (in inglese); i suoi test senza rete usano una struttura di file sintetica.
 
