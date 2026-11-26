@@ -3,7 +3,7 @@
 ## 1.0.1 (2026-11-26, documentation only, no code change)
 
 - README and citation link to the study report; the size canary is explained; the English README is marked as the
-  reference version. Continuous integration runs the tests and the synthetic example on push and pull request.
+  reference version.
 
 ## 1.0.0 (2026-11-22)
 
