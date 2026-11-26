@@ -1,8 +1,8 @@
 # prereg-research-agents — doing quantitative research with AI agents without fooling yourself
 
-Research on methods for running quantitative research with separated AI agents and pre-registered plans, carried out by Dennis Gallicchio, 2025-2026.
+Research on methods for running quantitative research with separated AI agents and pre-registered plans, carried out by Dennis Gallicchio, closed in November 2026.
 
-**What was done.** This toolkit was extracted from a study, run from 2025 to November 2026, on a retail trader's chances in micro
+**What was done.** This toolkit was extracted from a study, run up to November 2026, on a retail trader's chances in micro
 futures. It turns the method that study ended up with into a small, generic Python package and a Claude Code plugin:
 validation of sealed plans (sha256 and UTC time, checked at the start and the end of every run), null hypotheses
 that repeat the whole selection inside every replica, simulation-based power, Holm correction over the cumulative

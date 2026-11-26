@@ -1,8 +1,8 @@
 # prereg-research-agents — fare ricerca quantitativa con agenti senza ingannarsi
 
-Ricerca sui metodi per fare ricerca quantitativa con agenti separati e piani sigillati, svolta da Dennis Gallicchio, 2025-2026.
+Ricerca sui metodi per fare ricerca quantitativa con agenti separati e piani sigillati, svolta da Dennis Gallicchio, chiusa nel novembre 2026.
 
-**Che cosa è stato fatto.** Questo strumento è stato estratto da uno studio, svolto dal 2025 al novembre 2026, sulle possibilità di un
+**Che cosa è stato fatto.** Questo strumento è stato estratto da uno studio, svolto fino al novembre 2026, sulle possibilità di un
 privato sui future micro. Trasforma il metodo a cui quello studio è arrivato in un piccolo pacchetto Python generico e
 in un plugin per Claude Code: validazione dei piani sigillati (sha256 e ora UTC, verificati all'inizio e alla fine di
 ogni corsa), ipotesi nulle che ripetono l'intera selezione dentro ogni replica, potenza per simulazione, correzione di

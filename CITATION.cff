@@ -5,8 +5,8 @@ title: "prereg-research-agents: pre-registered quantitative research with separa
 authors:
   - given-names: Dennis
     family-names: Gallicchio
-version: "1.0"
-date-released: "2026-11-22"
+version: "1.0.1"
+date-released: "2026-11-26"
 license: Apache-2.0
 repository-code: "https://github.com/gallicchiod/prereg-research-agents"
 keywords:
@@ -18,7 +18,7 @@ keywords:
   - AI agents
 references:
   - type: report
-    title: "Is there a net edge for a retail trader in micro futures? A pre-registered study, 2025-2026"
+    title: "Is there a net edge for a retail trader in micro futures? A pre-registered study"
     authors:
       - given-names: Dennis
         family-names: Gallicchio

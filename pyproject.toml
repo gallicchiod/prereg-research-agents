@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "prereg-research-agents"
-version = "1.0.0"
+version = "1.0.1"
 description = "Pre-registered quantitative research with separated AI agents: validation toolkit (import name prereg_validation) and Claude Code plugin."
 readme = "README.md"
 requires-python = ">=3.10"
