@@ -1,0 +1,14 @@
+{
+  "title": "prereg-research-agents: doing quantitative research with AI agents without fooling yourself",
+  "upload_type": "software",
+  "description": "Python toolkit (prereg_validation) and Claude Code plugin for pre-registered quantitative research with separated AI agents: validation of sealed plans, nulls that repeat the whole selection, simulation-based power, cumulative Holm correction, an append-only ledger, a single-source cost file with a fail-closed scanner, and a causality check covering entry and exit prices. Extracted from a study of retail micro-futures trading.",
+  "creators": [{"name": "Gallicchio, Dennis"}],
+  "license": "Apache-2.0",
+  "keywords": ["quantitative finance", "pre-registration", "multiple testing", "AI agents", "Claude Code", "reproducibility"],
+  "version": "1.0.2",
+  "language": "eng",
+  "access_right": "open",
+  "related_identifiers": [
+    {"identifier": "https://github.com/gallicchiod/retail-futures-edge-study", "relation": "isSupplementTo", "resource_type": "publication", "scheme": "url"}
+  ]
+}
