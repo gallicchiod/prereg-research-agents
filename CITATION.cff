@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this toolkit or its method, please cite it as below."
 type: software
-title: "prereg-research-agents: pre-registered quantitative research with separated AI agents"
+title: "prereg-research-agents — doing quantitative research with AI agents without fooling yourself"
 authors:
   - given-names: Dennis
     family-names: Gallicchio
-version: "1.0.1"
-date-released: "2026-11-26"
+version: "1.0.2"
+date-released: "2026-11-28"
 license: Apache-2.0
 repository-code: "https://github.com/gallicchiod/prereg-research-agents"
 keywords:

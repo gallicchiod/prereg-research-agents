@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (2026-11-28, documentation only, no code change)
+
+- The title in `CITATION.cff` is now the same as the first line of the README.
+
 ## 1.0.1 (2026-11-26, documentation only, no code change)
 
 - README and citation link to the study report; the size canary is explained; the English README is marked as the
