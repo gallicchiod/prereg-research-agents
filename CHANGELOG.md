@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 (2026-11-28, metadata only, no code change)
+
+- Version bump so that Zenodo archives the release and assigns a DOI.
+
 ## 1.0.2 (2026-11-28, documentation only, no code change)
 
 - The title in `CITATION.cff` is now the same as the first line of the README.

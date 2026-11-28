@@ -5,7 +5,7 @@ title: "prereg-research-agents — doing quantitative research with AI agents wi
 authors:
   - given-names: Dennis
     family-names: Gallicchio
-version: "1.0.2"
+version: "1.0.3"
 date-released: "2026-11-28"
 license: Apache-2.0
 repository-code: "https://github.com/gallicchiod/prereg-research-agents"

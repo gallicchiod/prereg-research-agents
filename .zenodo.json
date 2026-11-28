@@ -5,7 +5,7 @@
   "creators": [{"name": "Gallicchio, Dennis"}],
   "license": "Apache-2.0",
   "keywords": ["quantitative finance", "pre-registration", "multiple testing", "AI agents", "Claude Code", "reproducibility"],
-  "version": "1.0.2",
+  "version": "1.0.3",
   "language": "eng",
   "access_right": "open",
   "related_identifiers": [
