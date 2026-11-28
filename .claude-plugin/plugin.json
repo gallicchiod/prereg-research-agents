@@ -1,6 +1,6 @@
 {
   "name": "prereg-research-agents",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Pre-registered quantitative research with separated AI agents: three roles with separated context (proposer, executor, validator), sealed plans, causal-entry audit, cumulative Holm over a ledger, single-source costs.",
   "author": {
     "name": "Dennis Gallicchio"
