@@ -1,5 +1,7 @@
 # prereg-research-agents — fare ricerca quantitativa con agenti senza ingannarsi
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24624347.svg)](https://doi.org/10.5281/zenodo.24624347)
+
 Ricerca sui metodi per fare ricerca quantitativa con agenti separati e piani sigillati, svolta da Dennis Gallicchio, chiusa nel novembre 2026.
 
 **Che cosa è stato fatto.** Questo strumento è stato estratto da uno studio, svolto fino al novembre 2026, sulle possibilità di un

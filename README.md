@@ -1,5 +1,7 @@
 # prereg-research-agents — doing quantitative research with AI agents without fooling yourself
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24624347.svg)](https://doi.org/10.5281/zenodo.24624347)
+
 Research on methods for running quantitative research with separated AI agents and pre-registered plans, carried out by Dennis Gallicchio, closed in November 2026.
 
 **What was done.** This toolkit was extracted from a study, run up to November 2026, on a retail trader's chances in micro
